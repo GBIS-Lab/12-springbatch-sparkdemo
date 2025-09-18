@@ -1,0 +1,5 @@
+[
+  {"nom":"Delaroche","prenom":"AAA","age":30,"salaire":45000},
+  {"nom":"Bob","prenom":"Thibaut","age":25,"salaire": 50000},
+  {"nom":"Charlie","prenom":"Patrick","age":35,"salaire": 60000}
+]
